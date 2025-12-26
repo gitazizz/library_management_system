@@ -1,0 +1,8 @@
+bcrypt==4.0.1
+Pillow==10.0.0  # For barcode/images if needed
+# Tkinter is included with Python
+bcrypt==4.0.1
+Pillow==10.0.0
+# For optional barcode generation
+python-barcode==0.14.0
+qrcode==7.4.2

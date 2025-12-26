@@ -1,0 +1,24 @@
+library_management_system/
+│
+├── app/                          # Application source code
+│   ├── __init__.py
+│   ├── main.py                   # Main entry point
+│   ├── database.py               # Database connection and setup
+│   ├── auth.py                   # Authentication system
+│   ├── gui.py                    # Main GUI application
+│   ├── admin_panel.py           # Admin interface (complete)
+│   ├── librarian_panel.py       # Librarian interface (complete)
+│   └── reader_panel.py          # Reader interface (complete)
+│
+├── data/                         # Database and data files
+│   └── library.db               # SQLite database (auto-created)
+│
+├── backups/                      # Database backups (auto-created)
+│
+├── requirements.txt              # Python dependencies
+├── run.py                       # Cross-platform launcher
+├── build.py                     # Distribution builder
+├── install.sh                   # Linux/macOS install script
+├── install.bat                  # Windows install script
+├── README.md                    # Documentation
+└── project_structure.txt        # This file
